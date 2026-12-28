@@ -1,0 +1,6 @@
+# Written by Claude Code when it loads a plugin from its folder
+.claude-plugin/types/
+
+node_modules/
+*.log
+.DS_Store

@@ -1,0 +1,10 @@
+{
+  "name": "status-bar",
+  "version": "1.0.0",
+  "description": "Two-line status bar for Claude Code: project, branch, model, effort, context and usage limit.",
+  "author": { "name": "klakiers", "url": "https://github.com/klakiers" },
+  "homepage": "https://github.com/klakiers/claude-code-session-kit",
+  "repository": "https://github.com/klakiers/claude-code-session-kit",
+  "license": "MIT",
+  "keywords": ["status line", "status bar", "context", "usage", "git"]
+}

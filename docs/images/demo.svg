@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1048" height="280" viewBox="0 0 1048 280" font-family="ui-monospace, 'Cascadia Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="14">
+<rect width="1048" height="280" rx="10" fill="#1a1b26"/>
+<text x="20.0" y="35" textLength="8.4" fill="#a8a8a8" xml:space="preserve">❯</text>
+<text x="36.8" y="35" textLength="915.6" fill="#ffffff" xml:space="preserve">The cart total ignores discount codes. Answer in one short sentence, without tools: where would you add them?</text>
+<text x="20.0" y="75" textLength="8.4" fill="#ffffff" xml:space="preserve">●</text>
+<text x="36.8" y="75" textLength="982.8" fill="#d4d4d4" xml:space="preserve">I'd apply them in the function that calculates the cart total, after summing the line items and before adding tax and</text>
+<text x="36.8" y="95" textLength="428.4" fill="#d4d4d4" xml:space="preserve">shipping, though I haven't looked at your code yet.</text>
+<text x="20.0" y="135" textLength="8.4" fill="#a8a8a8" xml:space="preserve">✻</text>
+<text x="36.8" y="135" textLength="218.4" fill="#a8a8a8" xml:space="preserve">Worked for 2s · done 12:29</text>
+<text x="20.0" y="175" textLength="772.8" fill="#857fbd" xml:space="preserve">────────────────────────────────────────────────────────────────────────────────────────────</text>
+<rect x="792.8" y="160" width="226.8" height="20" fill="#857fbd"/>
+<text x="801.2" y="175" textLength="210.0" fill="#000000" xml:space="preserve">cart-total-discount-codes</text>
+<text x="1019.6" y="175" textLength="8.4" fill="#857fbd" xml:space="preserve">─</text>
+<text x="20.0" y="195" textLength="8.4" fill="#d4d4d4" xml:space="preserve">❯</text>
+<text x="20.0" y="215" textLength="1008.0" fill="#857fbd" xml:space="preserve">────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────</text>
+<text x="36.8" y="235" textLength="92.4" fill="#b388ff" font-weight="bold" xml:space="preserve">…/demo/shop</text>
+<text x="137.6" y="235" textLength="8.4" fill="#646464" xml:space="preserve">·</text>
+<text x="154.4" y="235" textLength="109.2" fill="#e5c07b" font-weight="bold" xml:space="preserve">fix-discounts</text>
+<text x="36.8" y="255" textLength="67.2" fill="#c678dd" font-weight="bold" xml:space="preserve">Opus 5.6</text>
+<text x="112.4" y="255" textLength="16.8" fill="#c678dd" xml:space="preserve">1M</text>
+<text x="137.6" y="255" textLength="8.4" fill="#e06c75" font-weight="bold" xml:space="preserve">●</text>
+<text x="154.4" y="255" textLength="33.6" fill="#c678dd" xml:space="preserve">High</text>
+<text x="196.4" y="255" textLength="8.4" fill="#646464" xml:space="preserve">·</text>
+<text x="213.2" y="255" textLength="33.6" fill="#a8a8a8" xml:space="preserve">ctx:</text>
+<text x="255.2" y="255" textLength="16.8" fill="#98c379" font-weight="bold" xml:space="preserve">4%</text>
+<text x="280.4" y="255" textLength="8.4" fill="#646464" xml:space="preserve">·</text>
+<text x="297.2" y="255" textLength="67.2" fill="#a8a8a8" xml:space="preserve">session:</text>
+<text x="372.8" y="255" textLength="25.2" fill="#98c379" font-weight="bold" xml:space="preserve">14%</text>
+<text x="406.4" y="255" textLength="75.6" fill="#646464" xml:space="preserve">(↻ 14:00)</text>
+</svg>

@@ -1,0 +1,10 @@
+{
+  "name": "session-label",
+  "version": "1.0.0",
+  "description": "Names each new Claude Code session after its first prompt and gives it its project's color.",
+  "author": { "name": "klakiers", "url": "https://github.com/klakiers" },
+  "homepage": "https://github.com/klakiers/claude-code-session-kit",
+  "repository": "https://github.com/klakiers/claude-code-session-kit",
+  "license": "MIT",
+  "keywords": ["session", "name", "color", "rename"]
+}

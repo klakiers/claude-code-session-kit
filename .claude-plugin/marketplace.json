@@ -1,0 +1,19 @@
+{
+  "name": "session-kit",
+  "owner": { "name": "klakiers", "url": "https://github.com/klakiers" },
+  "metadata": {
+    "description": "Tell your Claude Code sessions apart: a two-line status bar, and automatic session names and colors."
+  },
+  "plugins": [
+    {
+      "name": "status-bar",
+      "source": "./plugins/status-bar",
+      "description": "Two-line status bar: project, branch, model, effort, context and usage limit."
+    },
+    {
+      "name": "session-label",
+      "source": "./plugins/session-label",
+      "description": "Names each new session after its first prompt and gives it its project's color."
+    }
+  ]
+}
