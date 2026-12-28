@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="718" viewBox="0 0 1120 718" font-family="ui-monospace, 'Cascadia Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="14">
+<rect x="0.0" y="0" width="552.8" height="352" rx="10" fill="#1a1b26"/>
+<text x="16.0" y="31" textLength="8.4" fill="#a8a8a8" xml:space="preserve">❯</text>
+<text x="32.8" y="31" textLength="495.6" fill="#ffffff" xml:space="preserve">Users are sent back to the login page after Google sign-in.</text>
+<text x="32.8" y="51" textLength="453.6" fill="#ffffff" xml:space="preserve">What is the usual cause? Answer in one short sentence,</text>
+<text x="32.8" y="71" textLength="117.6" fill="#ffffff" xml:space="preserve">without tools.</text>
+<text x="16.0" y="111" textLength="8.4" fill="#ffffff" xml:space="preserve">●</text>
+<text x="32.8" y="111" textLength="478.8" fill="#d4d4d4" xml:space="preserve">The session cookie usually isn't being saved or sent back</text>
+<text x="32.8" y="131" textLength="327.6" fill="#d4d4d4" xml:space="preserve">after the OAuth callback (often a wrong</text>
+<text x="368.8" y="131" textLength="67.2" fill="#b1b9f9" xml:space="preserve">SameSite</text>
+<text x="436.0" y="131" textLength="8.4" fill="#d4d4d4" xml:space="preserve">,</text>
+<text x="452.8" y="131" textLength="50.4" fill="#b1b9f9" xml:space="preserve">Secure</text>
+<text x="503.2" y="131" textLength="33.6" fill="#d4d4d4" xml:space="preserve">, or</text>
+<text x="32.8" y="151" textLength="495.6" fill="#d4d4d4" xml:space="preserve">domain setting), so the app sees the user as logged out and</text>
+<text x="32.8" y="171" textLength="201.6" fill="#d4d4d4" xml:space="preserve">redirects them to login.</text>
+<text x="16.0" y="211" textLength="243.6" fill="#a8a8a8" xml:space="preserve">✻ Churned for 2s · done 13:17</text>
+<text x="16.0" y="251" textLength="268.8" fill="#6a9bcc" xml:space="preserve">────────────────────────────────</text>
+<rect x="284.8" y="236" width="243.6" height="20" fill="#6a9bcc"/>
+<text x="293.2" y="251" textLength="226.8" fill="#000000" xml:space="preserve">google-signin-redirect-loop</text>
+<text x="528.4" y="251" textLength="8.4" fill="#6a9bcc" xml:space="preserve">─</text>
+<text x="16.0" y="271" textLength="8.4" fill="#d4d4d4" xml:space="preserve">❯</text>
+<text x="16.0" y="291" textLength="520.8" fill="#6a9bcc" xml:space="preserve">──────────────────────────────────────────────────────────────</text>
+<text x="32.8" y="311" textLength="92.4" fill="#64b5f6" font-weight="bold" xml:space="preserve">…/demo/auth</text>
+<text x="133.6" y="311" textLength="8.4" fill="#646464" xml:space="preserve">·</text>
+<text x="150.4" y="311" textLength="117.6" fill="#e5c07b" font-weight="bold" xml:space="preserve">fix-login-loop</text>
+<text x="32.8" y="331" textLength="33.6" fill="#c678dd" font-weight="bold" xml:space="preserve">Opus</text>
+<text x="74.8" y="331" textLength="25.2" fill="#c678dd" font-weight="bold" xml:space="preserve">5.6</text>
+<text x="108.4" y="331" textLength="16.8" fill="#c678dd" xml:space="preserve">1M</text>
+<text x="133.6" y="331" textLength="8.4" fill="#e06c75" font-weight="bold" xml:space="preserve">●</text>
+<text x="150.4" y="331" textLength="33.6" fill="#c678dd" xml:space="preserve">High</text>
+<text x="192.4" y="331" textLength="8.4" fill="#646464" xml:space="preserve">·</text>
+<text x="209.2" y="331" textLength="33.6" fill="#a8a8a8" xml:space="preserve">ctx:</text>
+<text x="251.2" y="331" textLength="16.8" fill="#98c379" font-weight="bold" xml:space="preserve">4%</text>
+<text x="276.4" y="331" textLength="8.4" fill="#646464" xml:space="preserve">·</text>
+<text x="293.2" y="331" textLength="67.2" fill="#a8a8a8" xml:space="preserve">session:</text>
+<text x="368.8" y="331" textLength="25.2" fill="#98c379" font-weight="bold" xml:space="preserve">22%</text>
+<text x="402.4" y="331" textLength="16.8" fill="#646464" xml:space="preserve">(↻</text>
+<text x="427.6" y="331" textLength="50.4" fill="#646464" xml:space="preserve">14:00)</text>
+<rect x="566.8" y="0" width="552.8" height="352" rx="10" fill="#1a1b26"/>
+<text x="582.8" y="71" textLength="8.4" fill="#a8a8a8" xml:space="preserve">❯</text>
+<text x="599.6" y="71" textLength="495.6" fill="#ffffff" xml:space="preserve">Search finds nothing when a word has a typo. What would you</text>
+<text x="599.6" y="91" textLength="411.6" fill="#ffffff" xml:space="preserve">add? Answer in one short sentence, without tools.</text>
+<text x="582.8" y="131" textLength="8.4" fill="#ffffff" xml:space="preserve">●</text>
+<text x="599.6" y="131" textLength="470.4" fill="#d4d4d4" xml:space="preserve">Add fuzzy matching, so words within one or two character</text>
+<text x="599.6" y="151" textLength="504.0" fill="#d4d4d4" xml:space="preserve">edits of the query still match (scaled by word length), with</text>
+<text x="599.6" y="171" textLength="226.8" fill="#d4d4d4" xml:space="preserve">exact matches ranked first.</text>
+<text x="582.8" y="211" textLength="235.2" fill="#a8a8a8" xml:space="preserve">✻ Cooked for 2s · done 13:17</text>
+<text x="582.8" y="251" textLength="344.4" fill="#d97757" xml:space="preserve">─────────────────────────────────────────</text>
+<rect x="927.2" y="236" width="168.0" height="20" fill="#d97757"/>
+<text x="935.6" y="251" textLength="151.2" fill="#000000" xml:space="preserve">fuzzy-search-typos</text>
+<text x="1095.2" y="251" textLength="8.4" fill="#d97757" xml:space="preserve">─</text>
+<text x="582.8" y="271" textLength="8.4" fill="#d4d4d4" xml:space="preserve">❯</text>
+<text x="582.8" y="291" textLength="520.8" fill="#d97757" xml:space="preserve">──────────────────────────────────────────────────────────────</text>
+<text x="599.6" y="311" textLength="109.2" fill="#ff8a65" font-weight="bold" xml:space="preserve">…/demo/search</text>
+<text x="717.2" y="311" textLength="8.4" fill="#646464" xml:space="preserve">·</text>
+<text x="734.0" y="311" textLength="117.6" fill="#e5c07b" font-weight="bold" xml:space="preserve">typo-tolerance</text>
+<text x="599.6" y="331" textLength="50.4" fill="#c678dd" font-weight="bold" xml:space="preserve">Sonnet</text>
+<text x="658.4" y="331" textLength="25.2" fill="#c678dd" font-weight="bold" xml:space="preserve">5.6</text>
+<text x="692.0" y="331" textLength="16.8" fill="#c678dd" xml:space="preserve">1M</text>
+<text x="717.2" y="331" textLength="8.4" fill="#e06c75" font-weight="bold" xml:space="preserve">◐</text>
+<text x="734.0" y="331" textLength="50.4" fill="#c678dd" xml:space="preserve">Medium</text>
+<text x="792.8" y="331" textLength="8.4" fill="#646464" xml:space="preserve">·</text>
+<text x="809.6" y="331" textLength="33.6" fill="#a8a8a8" xml:space="preserve">ctx:</text>
+<text x="851.6" y="331" textLength="16.8" fill="#98c379" font-weight="bold" xml:space="preserve">4%</text>
+<text x="876.8" y="331" textLength="8.4" fill="#646464" xml:space="preserve">·</text>
+<text x="893.6" y="331" textLength="67.2" fill="#a8a8a8" xml:space="preserve">session:</text>
+<text x="969.2" y="331" textLength="25.2" fill="#98c379" font-weight="bold" xml:space="preserve">22%</text>
+<text x="1002.8" y="331" textLength="16.8" fill="#646464" xml:space="preserve">(↻</text>
+<text x="1028.0" y="331" textLength="50.4" fill="#646464" xml:space="preserve">14:00)</text>
+<rect x="0.0" y="366" width="552.8" height="352" rx="10" fill="#1a1b26"/>
+<text x="16.0" y="437" textLength="8.4" fill="#a8a8a8" xml:space="preserve">❯</text>
+<text x="32.8" y="437" textLength="478.8" fill="#ffffff" xml:space="preserve">Failed payments are never retried. What should handle the</text>
+<text x="32.8" y="457" textLength="445.2" fill="#ffffff" xml:space="preserve">retries? Answer in one short sentence, without tools.</text>
+<text x="16.0" y="497" textLength="8.4" fill="#ffffff" xml:space="preserve">●</text>
+<text x="32.8" y="497" textLength="495.6" fill="#d4d4d4" xml:space="preserve">A durable background job queue should handle them, retrying</text>
+<text x="32.8" y="517" textLength="487.2" fill="#d4d4d4" xml:space="preserve">with exponential backoff, a capped number of attempts, and</text>
+<text x="32.8" y="537" textLength="411.6" fill="#d4d4d4" xml:space="preserve">idempotency keys so no customer is charged twice.</text>
+<text x="16.0" y="577" textLength="235.2" fill="#a8a8a8" xml:space="preserve">✻ Cooked for 1s · done 13:17</text>
+<text x="16.0" y="617" textLength="310.8" fill="#0891b2" xml:space="preserve">─────────────────────────────────────</text>
+<rect x="326.8" y="602" width="201.6" height="20" fill="#0891b2"/>
+<text x="335.2" y="617" textLength="184.8" fill="#000000" xml:space="preserve">payment-retry-handling</text>
+<text x="528.4" y="617" textLength="8.4" fill="#0891b2" xml:space="preserve">─</text>
+<text x="16.0" y="637" textLength="8.4" fill="#d4d4d4" xml:space="preserve">❯</text>
+<text x="16.0" y="657" textLength="520.8" fill="#0891b2" xml:space="preserve">──────────────────────────────────────────────────────────────</text>
+<text x="32.8" y="677" textLength="117.6" fill="#4dd0b4" font-weight="bold" xml:space="preserve">…/demo/backend</text>
+<text x="158.8" y="677" textLength="8.4" fill="#646464" xml:space="preserve">·</text>
+<text x="175.6" y="677" textLength="92.4" fill="#e5c07b" font-weight="bold" xml:space="preserve">retry-queue</text>
+<text x="32.8" y="697" textLength="33.6" fill="#c678dd" font-weight="bold" xml:space="preserve">Opus</text>
+<text x="74.8" y="697" textLength="25.2" fill="#c678dd" font-weight="bold" xml:space="preserve">5.6</text>
+<text x="108.4" y="697" textLength="16.8" fill="#c678dd" xml:space="preserve">1M</text>
+<text x="133.6" y="697" textLength="8.4" fill="#e06c75" font-weight="bold" xml:space="preserve">◉</text>
+<text x="150.4" y="697" textLength="42.0" fill="#c678dd" xml:space="preserve">xHigh</text>
+<text x="200.8" y="697" textLength="8.4" fill="#646464" xml:space="preserve">·</text>
+<text x="217.6" y="697" textLength="33.6" fill="#a8a8a8" xml:space="preserve">ctx:</text>
+<text x="259.6" y="697" textLength="16.8" fill="#98c379" font-weight="bold" xml:space="preserve">4%</text>
+<text x="284.8" y="697" textLength="8.4" fill="#646464" xml:space="preserve">·</text>
+<text x="301.6" y="697" textLength="67.2" fill="#a8a8a8" xml:space="preserve">session:</text>
+<text x="377.2" y="697" textLength="25.2" fill="#98c379" font-weight="bold" xml:space="preserve">22%</text>
+<text x="410.8" y="697" textLength="16.8" fill="#646464" xml:space="preserve">(↻</text>
+<text x="436.0" y="697" textLength="50.4" fill="#646464" xml:space="preserve">14:00)</text>
+<rect x="566.8" y="366" width="552.8" height="352" rx="10" fill="#1a1b26"/>
+<text x="582.8" y="437" textLength="8.4" fill="#a8a8a8" xml:space="preserve">❯</text>
+<text x="599.6" y="437" textLength="470.4" fill="#ffffff" xml:space="preserve">The hero image loads too slowly on phones. What do I fix</text>
+<text x="599.6" y="457" textLength="428.4" fill="#ffffff" xml:space="preserve">first? Answer in one short sentence, without tools.</text>
+<text x="582.8" y="497" textLength="8.4" fill="#ffffff" xml:space="preserve">●</text>
+<text x="599.6" y="497" textLength="487.2" fill="#d4d4d4" xml:space="preserve">Use a responsive image: serve a properly sized, compressed</text>
+<text x="599.6" y="517" textLength="109.2" fill="#d4d4d4" xml:space="preserve">WebP/AVIF via</text>
+<text x="717.2" y="517" textLength="50.4" fill="#b1b9f9" xml:space="preserve">srcset</text>
+<text x="776.0" y="517" textLength="25.2" fill="#d4d4d4" xml:space="preserve">and</text>
+<text x="809.6" y="517" textLength="42.0" fill="#b1b9f9" xml:space="preserve">sizes</text>
+<text x="860.0" y="517" textLength="218.4" fill="#d4d4d4" xml:space="preserve">so phones download a small</text>
+<text x="599.6" y="537" textLength="352.8" fill="#d4d4d4" xml:space="preserve">file instead of the desktop-size original.</text>
+<text x="582.8" y="577" textLength="235.2" fill="#a8a8a8" xml:space="preserve">✻ Brewed for 1s · done 13:17</text>
+<text x="582.8" y="617" textLength="302.4" fill="#857fbd" xml:space="preserve">────────────────────────────────────</text>
+<rect x="885.2" y="602" width="210.0" height="20" fill="#857fbd"/>
+<text x="893.6" y="617" textLength="193.2" fill="#000000" xml:space="preserve">hero-image-mobile-speed</text>
+<text x="1095.2" y="617" textLength="8.4" fill="#857fbd" xml:space="preserve">─</text>
+<text x="582.8" y="637" textLength="8.4" fill="#d4d4d4" xml:space="preserve">❯</text>
+<text x="582.8" y="657" textLength="520.8" fill="#857fbd" xml:space="preserve">──────────────────────────────────────────────────────────────</text>
+<text x="599.6" y="677" textLength="159.6" fill="#e082f0" font-weight="bold" xml:space="preserve">…/demo/landing-page</text>
+<text x="767.6" y="677" textLength="8.4" fill="#646464" xml:space="preserve">·</text>
+<text x="784.4" y="677" textLength="67.2" fill="#e5c07b" font-weight="bold" xml:space="preserve">new-hero</text>
+<text x="599.6" y="697" textLength="42.0" fill="#c678dd" font-weight="bold" xml:space="preserve">Haiku</text>
+<text x="650.0" y="697" textLength="25.2" fill="#c678dd" font-weight="bold" xml:space="preserve">5.5</text>
+<text x="683.6" y="697" textLength="16.8" fill="#c678dd" xml:space="preserve">1M</text>
+<text x="708.8" y="697" textLength="8.4" fill="#e06c75" font-weight="bold" xml:space="preserve">○</text>
+<text x="725.6" y="697" textLength="25.2" fill="#c678dd" xml:space="preserve">Low</text>
+<text x="759.2" y="697" textLength="8.4" fill="#646464" xml:space="preserve">·</text>
+<text x="776.0" y="697" textLength="33.6" fill="#a8a8a8" xml:space="preserve">ctx:</text>
+<text x="818.0" y="697" textLength="16.8" fill="#98c379" font-weight="bold" xml:space="preserve">4%</text>
+<text x="843.2" y="697" textLength="8.4" fill="#646464" xml:space="preserve">·</text>
+<text x="860.0" y="697" textLength="67.2" fill="#a8a8a8" xml:space="preserve">session:</text>
+<text x="935.6" y="697" textLength="25.2" fill="#98c379" font-weight="bold" xml:space="preserve">22%</text>
+<text x="969.2" y="697" textLength="16.8" fill="#646464" xml:space="preserve">(↻</text>
+<text x="994.4" y="697" textLength="50.4" fill="#646464" xml:space="preserve">14:00)</text>
+</svg>

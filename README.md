@@ -3,14 +3,26 @@
 [![CI](https://github.com/klakiers/claude-code-session-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/klakiers/claude-code-session-kit/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-Two plugins for people who keep several [Claude Code](https://code.claude.com/docs) sessions open and want to tell them apart. Install one or both. They work on macOS, Windows and Linux, with nothing to configure.
+**Run multiple Claude Code sessions at once, and always know which is which.**
 
-![A Claude Code session with a purple prompt border, named cart-total-discount-codes. Under the prompt, the status bar shows the project, its branch, the model, the effort, the context used and the usage limit.](docs/images/demo.svg)
+When you work in several [Claude Code](https://code.claude.com/docs) sessions side by side, every terminal looks the same. Finding the right one takes time, and it is easy to send a prompt to the wrong project. Session Kit gives each session its own name, each project its own color, and every terminal a status line that says where you are.
 
-| Plugin | What it does |
+![Four Claude Code sessions side by side, one per project. Each has its own prompt color and a name made from its first prompt, such as google-signin-redirect-loop. Under each prompt, a status line shows the project, branch, model, effort, context used and usage limit.](docs/images/sessions.svg)
+
+## What it does for you
+
+| By hand, in every session | With Session Kit |
 | --- | --- |
-| [`status-bar`](#status-bar) | Shows the project, branch, model, effort, context and usage limit under the prompt. |
-| [`session-label`](#session-label) | Names each new session after your first prompt and gives it a color that matches the project. |
+| Type `/rename` so you can find the session later | Claude Haiku reads your first prompt and names the session |
+| Type `/color` to tell it from the others | The color is picked from the project's path, so you learn to recognize each project at a glance |
+| Check which project and branch you are in | The status line always shows it, with the model, effort, context and usage limit |
+
+It comes as two Claude Code plugins. Install one or both:
+
+- [`session-label`](#session-label-automatic-session-names-and-colors) names and colors your sessions.
+- [`status-bar`](#status-bar-a-status-line-for-every-session) adds the status line.
+
+Both work on macOS, Windows and Linux, with nothing to configure.
 
 ## Install
 
@@ -30,7 +42,7 @@ Claude Code asks whether to add the marketplace (this repository): answer `y`. I
 
 `status-bar` appears at once. `session-label` starts with the next session you open.
 
-## status-bar
+## status-bar: a status line for every session
 
 ```
 ~/code/shop ⧉ cart · fix-cart-total
@@ -51,10 +63,10 @@ Both percentages turn yellow at 40% and red at 60%.
 
 If you already have a `statusLine` command in your settings, `status-bar` is shown in its place. Your command comes back when you turn the plugin off.
 
-## session-label
+## session-label: automatic session names and colors
 
-- **Color:** each project has its own color, and a new session starts in the closest one that `/color` offers. Most projects have two close ones, such as blue and cyan. Their sessions take turns, so two in a row look different.
-- **Name:** when you send your first prompt, it becomes a short name in the language you wrote it in, such as `payment-retry-queue`. The prompt waits for the name for 4 seconds at most.
+- **Color:** it comes from the project's path, so a project looks the same tomorrow as it does today. Most projects get two close shades, such as blue and cyan, and their sessions take turns. That way you can also tell apart two sessions in one project. There are 12 project colors, so two projects can sometimes share one.
+- **Name:** when you send your first prompt, Claude Haiku turns it into a short name in the language you wrote it in, such as `payment-retry-queue`. The prompt waits for the name for 4 seconds at most.
 - **`/clear`:** the old session keeps its name, so you can find it in `/resume`. The new one gets its own.
 
 Your choices win: it never replaces a name from `/rename` or `--name`, or a color from `/color`. It leaves resumed sessions alone.
